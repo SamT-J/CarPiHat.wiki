@@ -3,12 +3,11 @@
 # Welcome to the home of all things CarPiHAT!
 Here you will find hardware documentation, installation instructions, and some examples of previous builds. Go take a look around!
 
-[Custom foo description](#Who-might-use-a-CarPiHAT?)
 
-1. What is the CarPiHAT?
-2. Who might use a CarPiHAT?
-3. Where can I buy a CarPiHAT?
-4. How do I set up my CarPiHAT?
+1. [What is the CarPiHAT?](#what-is-the-carpihat)
+2. [Who might use a CarPiHAT?](#who-might-use-a-carpihat)
+3. [Where can I buy a CarPiHAT?](#where-can-i-buy-a-carpihat)
+4. [How do I set up my CarPiHAT?](#how-do-i-set-up-my-carpihat)
 
 ## What is the CarPiHAT?
 The CarPiHAT is a Raspberry Pi HAT, designed to make installing a Raspberry Pi in your car, boat, truck, or any other perdominantly 12V system as painless as possible. The HAT conforms to the official Raspberry Pi specification, and is compatible with any Raspberry Pi with the 40 pin GPIO header, although it is primerily designed for use with non-zero variants. 
