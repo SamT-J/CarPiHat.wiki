@@ -1,3 +1,4 @@
+# CarPiHAT Wiki Documentation, Installation Guide and Build Logs
 <img src="https://github.com/gecko242/CarPiHat/blob/04654202ce0095ddc3ed0a00fbe14083fa52d847/TJD%20LOGO_WHITE.png" alt="drawing" width="600"/>
 
 # Welcome to the home of all things CarPiHAT!
