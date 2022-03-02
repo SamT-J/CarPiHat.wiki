@@ -1,6 +1,9 @@
+<img src="https://github.com/gecko242/CarPiHat/blob/04654202ce0095ddc3ed0a00fbe14083fa52d847/TJD%20LOGO_WHITE.png" alt="drawing" width="600"/>
 
 # Welcome to the home of all things CarPiHAT!
 Here you will find hardware documentation, installation instructions, and some examples of previous builds. Go take a look around!
+
+[Custom foo description](#Who-might-use-a-CarPiHAT?)
 
 1. What is the CarPiHAT?
 2. Who might use a CarPiHAT?
@@ -36,12 +39,12 @@ The I2C and 1W ports allow you to connect any number of external devices such as
 
 In the past, people have installed HAT's in their cars, boats and trucks, as well as using them as simple, robust Raspberry Pi power supplies.
 
-# Where can I buy a CarPiHAT?
+## Where can I buy a CarPiHAT?
 Currently, the best place to purchase a HAT is through the Pi Hut, in the UK. They offer competitive international shipping, and even offer the optional cooling shrouds:
 
 PI HUT LINK HERE
 
-# How do I set up my CarPiHAT?
+## How do I set up my CarPiHAT?
 Please find the quick start guide here:
 
 LINK TO QUICK START GUIDE
