@@ -47,4 +47,4 @@ PI HUT LINK HERE
 ## How do I set up my CarPiHAT?
 Please find the quick start guide here:
 
-LINK TO QUICK START GUIDE
+[Quick Start Guide](https://github.com/gecko242/CarPiHat/wiki/Quick-Start-Guide)
