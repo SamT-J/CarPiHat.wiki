@@ -1,5 +1,5 @@
 # Getting Started
-This page covers the basic setup for all of the peripherials present on the CarPiHAT.
+This page covers the basic setup for all of the peripherals present on the CarPiHAT.
 
 # Pinout:
 
@@ -12,17 +12,17 @@ This page covers the basic setup for all of the peripherials present on the CarP
 
 This means that the Raspberry Pi is switched on with the "Switched 12V". It then latches its own power, and looks for the "Switched 12V" to be turned off. It then performs a graceful shutdown, delatching the power supply when the CPU shuts down. You can, of course, leave the Pi powered up for as long as you like, if you are relying on the raspberry pi to be powered up for other tasks.
 
-There is a spare 5V output on the board. This can be used to power a display, and has been tested with the official Raspberry Pi Touch Display. If you intend to draw more than 1.5A continuously (including powering the Raspberry Pi), or placing the CarPiHAT in an area that is likely to suffer from high ambient temperatures, it is strongly recomended to include a fan to cool the power supply circuitry.
+There is a spare 5V output on the board. This can be used to power a display, and has been tested with the official Raspberry Pi Touch Display. If you intend to draw more than 1.5A continuously (including powering the Raspberry Pi), or placing the CarPiHAT in an area that is likely to suffer from high ambient temperatures, it is strongly recommended to include a fan to cool the power supply circuitry.
 
-On most of the later V0.3 boards, there are 2 LED's to aid with power supply fault finding. One (labled "5V",) indicates if the 5V supply to the Pi is active. The other, (labled "IGN") indicates that the switched 12V supply is active.
+On most of the later V0.3 boards, there are 2 LED's to aid with power supply fault finding. One (labeled "5V",) indicates if the 5V supply to the Pi is active. The other, (labeled "IGN") indicates that the switched 12V supply is active.
 
 **GPIO Layout:**
 - PSU Latch: **BCM25**
 - 12V Sense: **BCM12**
 # Opto-Isolated Inputs:
-The board features a few general purpose inputs, that can be used for things such as an ilumination sense, reverse detect or handbrake input. These are pretty standard opto-isolated inputs, and can accept between 12-18V. a HIGH input will bring the corresponding Pi GPIO pin HIGH. There is no difference between the "Reverse" or "Ilumination" input, and the "IN_1" and "IN_2" inputs, other than their names, so they can all be used interchangebly. 
+The board features a few general-purpose inputs, that can be used for things such as an illumination sense, reverse detect or handbrake input. These are pretty standard opto-isolated inputs, and can accept between 12-18V. a HIGH input will bring the corresponding Pi GPIO pin HIGH. There is no difference between the "Reverse" or "Illumination" input, and the "IN_1" and "IN_2" inputs, other than their names, so they can all be used interchangeably. 
 
-**NOTE** If you are using the SPI peripheral (including the CAN interface), it may be neccesary to redirect the CS1 pin, as it is shared with the reverse input. If you are having trouble getting the reverse input to work, consider adding the following to "/boot/config.txt"
+**NOTE** If you are using the SPI peripheral (including the CAN interface), it may be necessary to redirect the CS1 pin, as it is shared with the reverse input. If you are having trouble getting the reverse input to work, consider adding the following to "/boot/config.txt"
 
 >dtoverlay=spi0-cs,cs1_pin=24
 
@@ -68,7 +68,7 @@ The MCP2515 is connected using the SPI interface, and uses an 8MHz crystal.
 - INT: **BCM23**
 
 # Real Time Clock:
-The board features a real time clock that can be used to keep track of the system time across reboots. a DS3231MZ (V0.3), or DS1307 (V0.4, V0.5) is used for this, connected using the I2C bus. Since there is no battery backup on the board, the RTC is kept powered using the persistant 12V supply. The clock is supported within Raspbian, and thus no custom scripts are required. The OS simply reads the time on boot. 
+The board features a real time clock that can be used to keep track of the system time across reboots. a DS3231MZ (V0.3), or DS1307 (V0.4, V0.5) is used for this, connected using the I2C bus. Since there is no battery backup on the board, the RTC is kept powered using the persistent 12V supply. The clock is supported within Raspbian, and thus no custom scripts are required. The OS simply reads the time on boot. 
 
 To enable the RTC, follow these instructions (These are identical for all versions of CarPiHAT):
 
