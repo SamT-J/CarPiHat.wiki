@@ -125,6 +125,10 @@ while 1:
 ```
 Save this script to "/home/pi/carPiHat.py"
 
+**NOTE:** You may choose to run this script using a service. More details can be found here: 
+
+[Safe Shutdown Using a Service](https://github.com/gecko242/CarPiHat/wiki/Safe-Shutdown-using-a-Service)
+
 Then add the following to "/etc/rc.local"
 >python /home/pi/carPiHat.py &
 
