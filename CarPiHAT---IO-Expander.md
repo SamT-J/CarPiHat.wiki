@@ -44,7 +44,7 @@ The board features four general purpose inputs. They are a standard opto-isolate
 These inputs are mapped to **pins 12-15** of the expander IC.
 # Power Outputs:
 The board has four 0.8A high side switched outputs. These are powered via the main supply input so the voltage will corraspond accordingly.
-These outputs are mapped to **pins 8-10** of the expander IC.
+These outputs are mapped to **pins 8-11** of the expander IC.
 
 # Example:
 An example can be seen below - The library used was [**FGPIO**](https://pypi.org/project/FGPIO/)
