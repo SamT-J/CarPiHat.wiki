@@ -9,6 +9,7 @@ Here you will find hardware documentation, installation instructions, and some e
 2. [Who might use a CarPiHAT?](#who-might-use-a-carpihat)
 3. [Where can I buy a CarPiHAT?](#where-can-i-buy-a-carpihat)
 4. [How do I set up my CarPiHAT?](#how-do-i-set-up-my-carpihat)
+4. [What if I need more GPIO?](#What-if-I-need-more-IO-for-the-CarPiHAT)
 
 ## What is the CarPiHAT?
 The CarPiHAT is a Raspberry Pi HAT, designed to make installing a Raspberry Pi in your car, boat, truck, or any other predominantly 12V system as painless as possible. The HAT conforms to the official Raspberry Pi specification, and is compatible with any Raspberry Pi with the 40 pin GPIO header, although it is primarily designed for use with non-zero variants. 
@@ -50,3 +51,8 @@ Currently, the best place to purchase a HAT is through the Pi Hut, based in the 
 Please find the quick start guide here:
 
 [Quick Start Guide](https://github.com/gecko242/CarPiHat/wiki/Quick-Start-Guide)
+
+## What if I need more IO for the CarPiHAT?
+Please find documentation for the IO Expander here:
+
+[IO Expander](https://github.com/gecko242/CarPiHat/wiki/CarPiHAT---IO-Expander)
