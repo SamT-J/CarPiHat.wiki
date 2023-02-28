@@ -89,6 +89,12 @@ Then, add the following to "/etc/modules"
 - SDA: **BCM2**
 - SCL: **BCM3**
 
+# Digital to Analog Converter (DAC) - CPH Pro only:
+The CPH Pro contains a high quality digital to analog converter IC, that allows for much higher quality audio output than the native 3.5mm jack on the raspberry pi. The easiest way to enable the DAC is by using the "HiFiBerry" dtoverlay, as below:
+
+Add the following to "/etc/modules"
+>dtoverlay=hifiberry-dacplus
+
 # Safe Shutdown Example:
 There are various ways to implement the safe shutdown, depending on what your application requires. Here is one example, suited to using as a head unit inside a typical car. This will latch power as soon as the Pi boots, then monitor the switched 12V line for power loss. When this occurs, it will perform a safe shutdown of the Raspberry Pi, and then delatch the power. 
 
