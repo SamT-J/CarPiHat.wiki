@@ -128,6 +128,9 @@ while 1:
 			call("sudo shutdown -h now", shell=True)	# tell the Pi to shut down
 	else:
 		ignLowCounter = 0 						# reset our counter, 12V switched is HIGH again
+
+        time.sleep(0.1)  # Add a small sleep delay to reduce CPU usage
+
 ```
 Save this script to "/home/pi/carPiHat.py"
 
