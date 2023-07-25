@@ -92,7 +92,10 @@ Then, add the following to "/etc/modules"
 # Digital to Analog Converter (DAC) - CPH Pro only:
 The CPH Pro contains a high quality digital to analog converter IC, that allows for much higher quality audio output than the native 3.5mm jack on the raspberry pi. The easiest way to enable the DAC is by using the "HiFiBerry" dtoverlay, as below:
 
-Add the following to "/etc/modules"
+Remove the following from "/boot/config.txt" 
+>dtparam=audio=on
+
+Add the following to "/boot/config.txt"
 >dtoverlay=hifiberry-dacplus
 
 # Safe Shutdown Example:
