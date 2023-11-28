@@ -82,7 +82,7 @@ Add the following to "/etc/rc.local"
 >
 >date
 
-Then, add the following to "/etc/modules"
+Then, add the following to "/boot/config.txt"
 >dtoverlay=i2c-rtc,ds1307
 
 **GPIO Layout:**
