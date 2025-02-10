@@ -96,10 +96,19 @@ Remove the following from "/boot/config.txt"
 >dtparam=audio=on
 
 Add the following to "/boot/config.txt"
->dtoverlay=hifiberry-dacplus
+>dtoverlay=hifiberry-dacplus-std
+>dtoverlay=vc4-kms-v3d,noaudio
 
 # Safe Shutdown Example:
 There are various ways to implement the safe shutdown, depending on what your application requires. Here is one example, suited to using as a head unit inside a typical car. This will latch power as soon as the Pi boots, then monitor the switched 12V line for power loss. When this occurs, it will perform a safe shutdown of the Raspberry Pi, and then delatch the power. 
+
+**NOTE:** Due to the way that the GPIO is handled on the new Pi 5, you will need to install "rpi-lgpio", which is a compatibility layer between the "old" RPi.GPIO and lgpio.
+This can be done using the following command:
+>pip install rpi-lgpio
+
+Further details can be found [here](https://rpi-lgpio.readthedocs.io/en/latest/install.html).
+
+
 
 First of all, we need a small python script to monitor the power state:
 ```
