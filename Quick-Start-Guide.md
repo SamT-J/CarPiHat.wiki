@@ -16,6 +16,10 @@ There is a spare 5V output on the board. This can be used to power a display, an
 
 On most of the later V0.3 boards, there are 2 LED's to aid with power supply fault finding. One (labeled "5V",) indicates if the 5V supply to the Pi is active. The other, (labeled "IGN") indicates that the switched 12V supply is active.
 
+For RPi 5 and later, you may need to add the following line to "/boot/config.txt" in order to allow full power to the USB ports:
+
+>usb_max_current_enable=1
+
 **GPIO Layout:**
 - PSU Latch: **BCM25**
 - 12V Sense: **BCM12**
