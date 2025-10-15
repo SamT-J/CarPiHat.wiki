@@ -31,7 +31,7 @@ This creates the service, assigns a description, and tells it which file to poin
 
 Now, we need to issue the following commands to enable our service. This will start our new service, and print the status of it once running:
 ```
-sudo systemctl deamon-reload
+sudo systemctl daemon-reload
 sudo systemctl enable carpihat.service
 sudo systemctl start carpihat.service
 sudo systemctl status carpihat.service
